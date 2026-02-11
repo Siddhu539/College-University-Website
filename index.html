@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Excel College - Excellence in Education. Discover our world-class programs, experienced faculty, and modern campus facilities.">
+    <meta name="keywords" content="college, university, education, courses, admission, engineering, management">
+    <title>Excel College - Excellence in Education</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Excel College</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="login.html" class="btn btn-primary" id="authBtn">Login</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Shape Your Future with Excellence</h1>
+            <p>Join thousands of successful graduates who started their journey at Excel College. World-class education, experienced faculty, and cutting-edge facilities await you.</p>
+            <div class="hero-buttons">
+                <a href="admission.html" class="btn btn-primary">Apply Now</a>
+                <a href="courses.html" class="btn btn-secondary">Explore Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Slider -->
+    <section class="slider">
+        <div class="slide active">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1920" alt="Campus View">
+            <div class="slide-content">
+                <h2>Modern Campus Facilities</h2>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1920" alt="Students Learning">
+            <div class="slide-content">
+                <h2>Expert Faculty</h2>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1920" alt="Graduation">
+            <div class="slide-content">
+                <h2>World-Class Education</h2>
+            </div>
+        </div>
+        <div class="slider-arrows">
+            <div class="slider-arrow prev"><i class="fas fa-chevron-left"></i></div>
+            <div class="slider-arrow next"><i class="fas fa-chevron-right"></i></div>
+        </div>
+        <div class="slider-nav">
+            <div class="slider-dot active"></div>
+            <div class="slider-dot"></div>
+            <div class="slider-dot"></div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Students Enrolled</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Expert Faculty</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Courses Offered</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">Placement Rate %</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <h3>Welcome to Excel College</h3>
+                    <p>Since our establishment, Excel College has been at the forefront of providing quality education that bridges the gap between academic learning and industry requirements. Our commitment to excellence has made us one of the most preferred choices for students across the nation.</p>
+                    <p>We believe in nurturing talent through a perfect blend of theoretical knowledge and practical exposure, ensuring our graduates are ready to tackle real-world challenges.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div>
+                                <h4>Quality Education</h4>
+                                <p>Industry-aligned curriculum</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <div>
+                                <h4>Modern Labs</h4>
+                                <p>State-of-the-art facilities</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div>
+                                <h4>Placement Support</h4>
+                                <p>95% placement record</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div>
+                                <h4>Global Exposure</h4>
+                                <p>International collaborations</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800" alt="About Excel College">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses Section -->
+    <section class="section featured-courses">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Courses</h2>
+                <p>Explore our most popular programs designed to prepare you for a successful career</p>
+            </div>
+            <div class="courses-grid" id="featuredCourses">
+                <!-- Courses will be loaded dynamically -->
+            </div>
+            <div class="view-all">
+                <a href="courses.html" class="btn btn-primary">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notice Section -->
+    <section class="section notice">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notice Board</h2>
+                <p>Stay updated with the latest announcements and events</p>
+            </div>
+            <div class="notice-grid">
+                <div class="notice-board animate-on-scroll">
+                    <h3><i class="fas fa-bullhorn"></i> Latest Notices</h3>
+                    <div class="notice-item">
+                        <div class="notice-date">
+                            <span class="day">15</span>
+                            <span class="month">Mar</span>
+                        </div>
+                        <div class="notice-content">
+                            <h4>Admissions Open for 2024-25</h4>
+                            <p>Applications are now open for all undergraduate and postgraduate programs.</p>
+                        </div>
+                    </div>
+                    <div class="notice-item">
+                        <div class="notice-date">
+                            <span class="day">10</span>
+                            <span class="month">Mar</span>
+                        </div>
+                        <div class="notice-content">
+                            <h4>Annual Tech Fest 2024</h4>
+                            <p>Join us for the biggest technical event of the year from April 5-7.</p>
+                        </div>
+                    </div>
+                    <div class="notice-item">
+                        <div class="notice-date">
+                            <span class="day">05</span>
+                            <span class="month">Mar</span>
+                        </div>
+                        <div class="notice-content">
+                            <h4>Placement Drive - Tech Corp</h4>
+                            <p>On-campus placement opportunity for final year students.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="upcoming-events animate-on-scroll">
+                    <h3><i class="fas fa-calendar-alt"></i> Upcoming Events</h3>
+                    <div class="event-item">
+                        <div class="event-date">March 20, 2024</div>
+                        <h4>Guest Lecture on AI</h4>
+                        <p>Industry expert from Google discussing the future of Artificial Intelligence.</p>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-date">March 25, 2024</div>
+                        <h4>Career Counseling Session</h4>
+                        <p>Guidance for career planning and higher studies options.</p>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-date">April 1, 2024</div>
+                        <h4>Sports Day 2024</h4>
+                        <p>Annual sports competition for all students.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Students Say</h2>
+                <p>Hear from our successful graduates about their Excel College experience</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-item active">
+                    <p class="testimonial-content">"Excel College provided me with the perfect platform to launch my career. The practical approach to learning and industry exposure helped me secure a position at a top tech company within months of graduation."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" alt="Priya Sharma" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Software Engineer at Google</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <p class="testimonial-content">"The faculty at Excel College goes above and beyond to ensure student success. Their mentorship and the college's placement support were instrumental in shaping my career path."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Rahul Verma" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4>Rahul Verma</h4>
+                            <p>Data Scientist at Amazon</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <p class="testimonial-content">"My experience at Excel College was transformative. The holistic approach to education, combined with excellent infrastructure and extracurricular opportunities, made it an unforgettable journey."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" alt="Ananya Patel" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4>Ananya Patel</h4>
+                            <p>Marketing Manager at Microsoft</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <div class="testimonial-dot active"></div>
+                    <div class="testimonial-dot"></div>
+                    <div class="testimonial-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Gallery</h2>
+                <p>Glimpses of life at Excel College</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800" alt="Campus">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800" alt="Students">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600" alt="Library">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1530026186672-2cd00ffc50fe?w=600" alt="Lab">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Event">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600" alt="Study">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Excel College</span>
+                    </a>
+                    <p>Excel College is dedicated to providing world-class education and nurturing future leaders through innovative teaching methods and industry-relevant curriculum.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Engineering</a></li>
+                        <li><a href="courses.html">Management</a></li>
+                        <li><a href="courses.html">Computer Science</a></li>
+                        <li><a href="courses.html">Biotechnology</a></li>
+                        <li><a href="courses.html">Arts & Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Education Lane, Knowledge City, India</p>
+                    <p><i class="fas fa-phone"></i> +91 12345 67890</p>
+                    <p><i class="fas fa-envelope"></i> info@excelcollege.edu</p>
+                    <p><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 5:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Excel College. All Rights Reserved. | Designed with excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Course Modal -->
+    <div class="modal" id="courseModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Course Details</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

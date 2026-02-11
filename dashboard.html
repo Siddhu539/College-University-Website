@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Excel College Student Dashboard - View your courses, progress, and college updates.">
+    <title>Dashboard - Excel College</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Excel College</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="login.html" class="btn btn-primary" id="authBtn">Login</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Section -->
+    <section class="section dashboard">
+        <div class="container">
+            <div class="dashboard-grid">
+                <aside class="dashboard-sidebar animate-on-scroll">
+                    <div class="sidebar-user">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" alt="User" class="user-avatar">
+                        <h4 id="userName">Student Name</h4>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">B.Tech CSE</p>
+                    </div>
+                    <nav class="sidebar-nav">
+                        <a href="#" class="active"><i class="fas fa-home"></i> Dashboard</a>
+                        <a href="#"><i class="fas fa-book"></i> My Courses</a>
+                        <a href="#"><i class="fas fa-calendar-alt"></i> Schedule</a>
+                        <a href="#"><i class="fas fa-bullhorn"></i> Notices</a>
+                        <a href="#"><i class="fas fa-chart-line"></i> Progress</a>
+                        <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </nav>
+                </aside>
+                <main class="dashboard-content animate-on-scroll">
+                    <div class="dashboard-header">
+                        <div>
+                            <h2 id="welcomeMessage">Welcome back!</h2>
+                            <p>Here's what's happening with your courses today.</p>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <a href="courses.html" class="btn btn-secondary">Browse Courses</a>
+                            <a href="admission.html" class="btn btn-primary">Apply for New Course</a>
+                        </div>
+                    </div>
+                    <div class="dashboard-cards">
+                        <div class="dashboard-card">
+                            <i class="fas fa-book"></i>
+                            <h3>2</h3>
+                            <p>Enrolled Courses</p>
+                        </div>
+                        <div class="dashboard-card">
+                            <i class="fas fa-tasks"></i>
+                            <h3>12</h3>
+                            <p>Pending Assignments</p>
+                        </div>
+                        <div class="dashboard-card">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>8</h3>
+                            <p>Completed Tasks</p>
+                        </div>
+                    </div>
+                    <div class="enrolled-courses">
+                        <h3>My Enrolled Courses</h3>
+                        <div class="course-list" id="enrolledCourses">
+                            <!-- Courses will be loaded dynamically -->
+                        </div>
+                    </div>
+                    <div style="margin-top: 40px;">
+                        <h3>Recent Notices</h3>
+                        <div class="notice-board" style="background: var(--light-color); padding: 20px; border-radius: var(--border-radius);">
+                            <div class="notice-item">
+                                <div class="notice-date">
+                                    <span class="day">15</span>
+                                    <span class="month">Mar</span>
+                                </div>
+                                <div class="notice-content">
+                                    <h4>Mid-Term Examination Schedule</h4>
+                                    <p>The mid-term examination schedule has been released. Please check your email for details.</p>
+                                </div>
+                            </div>
+                            <div class="notice-item">
+                                <div class="notice-date">
+                                    <span class="day">12</span>
+                                    <span class="month">Mar</span>
+                                </div>
+                                <div class="notice-content">
+                                    <h4>Guest Lecture on Cloud Computing</h4>
+                                    <p>Join us for an interactive session on cloud computing by industry experts.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Excel College</span>
+                    </a>
+                    <p>Excel College is dedicated to providing world-class education and nurturing future leaders through innovative teaching methods and industry-relevant curriculum.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Engineering</a></li>
+                        <li><a href="courses.html">Management</a></li>
+                        <li><a href="courses.html">Computer Science</a></li>
+                        <li><a href="courses.html">Biotechnology</a></li>
+                        <li><a href="courses.html">Arts & Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Education Lane, Knowledge City, India</p>
+                    <p><i class="fas fa-phone"></i> +91 12345 67890</p>
+                    <p><i class="fas fa-envelope"></i> info@excelcollege.edu</p>
+                    <p><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 5:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Excel College. All Rights Reserved. | Designed with excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

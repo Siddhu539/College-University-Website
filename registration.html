@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for Excel College Student Portal - Create your account to access the dashboard.">
+    <title>Registration - Excel College</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Excel College</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="login.html" class="btn btn-primary" id="authBtn">Login</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Registration Section -->
+    <section class="section" style="padding-top: 120px; min-height: 100vh; display: flex; align-items: center;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; max-width: 1000px; margin: 0 auto;">
+                <div class="animate-on-scroll">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Join Excel College!</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 30px;">Create your student account to access the dashboard, view courses, and stay updated with college activities.</p>
+                    <div class="about-features" style="grid-template-columns: 1fr;">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <h4>Quick Registration</h4>
+                                <p>Simple form, instant account creation</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-lock"></i></div>
+                            <div>
+                                <h4>Secure Data</h4>
+                                <p>Your information is safe with us</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-star"></i></div>
+                            <div>
+                                <h4>Exclusive Access</h4>
+                                <p>Get access to student resources</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-container animate-on-scroll">
+                    <div style="text-align: center; margin-bottom: 30px;">
+                        <i class="fas fa-user-plus" style="font-size: 3rem; color: var(--primary-color);"></i>
+                        <h3 style="margin-top: 15px;">Create Account</h3>
+                        <p style="margin: 0;">Fill in your details to register</p>
+                    </div>
+                    <form id="registrationForm">
+                        <div class="form-group">
+                            <label for="regName">Full Name *</label>
+                            <input type="text" id="regName" name="name" placeholder="Enter your full name">
+                            <span class="error-message">Name must be at least 2 characters</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="regEmail">Email Address *</label>
+                            <input type="email" id="regEmail" name="email" placeholder="Enter your email">
+                            <span class="error-message">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="regPassword">Password *</label>
+                            <input type="password" id="regPassword" name="password" placeholder="Create a password">
+                            <span class="error-message">Password must be at least 6 characters</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="regConfirmPassword">Confirm Password *</label>
+                            <input type="password" id="regConfirmPassword" name="confirmPassword" placeholder="Confirm your password">
+                            <span class="error-message">Passwords do not match</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-btn">Register</button>
+                    </form>
+                    <div class="form-footer">
+                        <p>Already have an account? <a href="login.html">Login here</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="margin-top: auto;">
+        <div class="container">
+            <div class="footer-bottom" style="background: transparent; padding: 20px 0;">
+                <p>&copy; 2024 Excel College. All Rights Reserved. | Designed with excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to Excel College Student Portal - Access your dashboard, courses, and more.">
+    <title>Login - Excel College</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Excel College</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="login.html" class="btn btn-primary active" id="authBtn">Login</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="section" style="padding-top: 120px; min-height: 100vh; display: flex; align-items: center;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; max-width: 1000px; margin: 0 auto;">
+                <div class="animate-on-scroll">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Welcome Back!</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 30px;">Login to access your student dashboard, view enrolled courses, and stay updated with college activities.</p>
+                    <div class="about-features" style="grid-template-columns: 1fr;">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-book"></i></div>
+                            <div>
+                                <h4>Access Your Courses</h4>
+                                <p>View and track your enrolled courses</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-calendar-alt"></i></div>
+                            <div>
+                                <h4>Stay Updated</h4>
+                                <p>Check notices and upcoming events</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                            <div>
+                                <h4>Track Progress</h4>
+                                <p>Monitor your academic performance</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-container animate-on-scroll">
+                    <div style="text-align: center; margin-bottom: 30px;">
+                        <i class="fas fa-graduation-cap" style="font-size: 3rem; color: var(--primary-color);"></i>
+                        <h3 style="margin-top: 15px;">Student Login</h3>
+                        <p style="margin: 0;">Enter your credentials to access dashboard</p>
+                    </div>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="loginEmail">Email Address *</label>
+                            <input type="email" id="loginEmail" name="email" placeholder="Enter your email">
+                            <span class="error-message">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Password *</label>
+                            <input type="password" id="loginPassword" name="password" placeholder="Enter your password">
+                            <span class="error-message">Password is required</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-btn">Login</button>
+                    </form>
+                    <div class="form-footer">
+                        <p>Don't have an account? <a href="registration.html">Register here</a></p>
+                        <p style="margin-top: 10px;"><a href="#">Forgot password?</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="margin-top: auto;">
+        <div class="container">
+            <div class="footer-bottom" style="background: transparent; padding: 20px 0;">
+                <p>&copy; 2024 Excel College. All Rights Reserved. | Designed with excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

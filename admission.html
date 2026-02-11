@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apply for admission at Excel College - Fill out our online application form for 2024-25 academic year.">
+    <title>Admission - Excel College</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Excel College</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="admission.html" class="active">Admission</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="login.html" class="btn btn-primary" id="authBtn">Login</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Admission Form</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Admission</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Form Section -->
+    <section class="section form-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Apply for 2024-25 Academic Year</h2>
+                <p>Fill out the form below to apply for admission. Our team will contact you within 24 hours.</p>
+            </div>
+            <div class="form-container">
+                <form id="admissionForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+                        <span class="error-message">Please enter your full name</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="admissionEmail">Email Address *</label>
+                        <input type="email" id="admissionEmail" name="email" placeholder="Enter your email">
+                        <span class="error-message">Please enter a valid email</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit phone number">
+                        <span class="error-message">Please enter a valid 10-digit phone number</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="admissionCourse">Select Course *</label>
+                        <select id="admissionCourse" name="course">
+                            <option value="">Select a Course</option>
+                        </select>
+                        <span class="error-message">Please select a course</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Why do you want to join Excel College? *</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your motivation..."></textarea>
+                        <span class="error-message">Please enter a message (at least 10 characters)</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-btn">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Process -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Admission Process</h2>
+                <p>Simple steps to join Excel College</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card animate-on-scroll">
+                    <div class="course-content" style="text-align: center;">
+                        <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: white; font-size: 1.5rem; font-weight: 700;">1</div>
+                        <h3>Fill Application</h3>
+                        <p>Complete the online application form with your details and course preferences.</p>
+                    </div>
+                </div>
+                <div class="course-card animate-on-scroll">
+                    <div class="course-content" style="text-align: center;">
+                        <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: white; font-size: 1.5rem; font-weight: 700;">2</div>
+                        <h3>Document Verification</h3>
+                        <p>Upload or submit required documents for verification.</p>
+                    </div>
+                </div>
+                <div class="course-card animate-on-scroll">
+                    <div class="course-content" style="text-align: center;">
+                        <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: white; font-size: 1.5rem; font-weight: 700;">3</div>
+                        <h3>Interview</h3>
+                        <p>Attend an online or in-person interview with our admission team.</p>
+                    </div>
+                </div>
+                <div class="course-card animate-on-scroll">
+                    <div class="course-content" style="text-align: center;">
+                        <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: white; font-size: 1.5rem; font-weight: 700;">4</div>
+                        <h3>Get Admission</h3>
+                        <p>Receive your admission letter and complete the enrollment process.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Required Documents -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Required Documents</h2>
+                <p>Documents needed for admission</p>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="about-features">
+                    <div class="feature-item animate-on-scroll">
+                        <div class="feature-icon"><i class="fas fa-file-alt"></i></div>
+                        <div>
+                            <h4>10th & 12th Marksheets</h4>
+                            <p>Original and photocopy of marksheets</p>
+                        </div>
+                    </div>
+                    <div class="feature-item animate-on-scroll">
+                        <div class="feature-icon"><i class="fas fa-id-card"></i></div></div>
+                        <div>
+                            <h4>ID Proof</h4>
+                            <p>Aadhar Card or any government ID</p>
+                        </div>
+                    </div>
+                    <div class="feature-item animate-on-scroll">
+                        <div class="feature-icon"><i class="fas fa-image"></i></div>
+                        <div>
+                            <h4>Photographs</h4>
+                            <p>Recent passport size photos (4 copies)</p>
+                        </div>
+                    </div>
+                    <div class="feature-item animate-on-scroll">
+                        <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+                        <div>
+                            <h4>Transfer Certificate</h4>
+                            <p>TC from previous institution</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Excel College</span>
+                    </a>
+                    <p>Excel College is dedicated to providing world-class education and nurturing future leaders through innovative teaching methods and industry-relevant curriculum.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Engineering</a></li>
+                        <li><a href="courses.html">Management</a></li>
+                        <li><a href="courses.html">Computer Science</a></li>
+                        <li><a href="courses.html">Biotechnology</a></li>
+                        <li><a href="courses.html">Arts & Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Education Lane, Knowledge City, India</p>
+                    <p><i class="fas fa-phone"></i> +91 12345 67890</p>
+                    <p><i class="fas fa-envelope"></i> info@excelcollege.edu</p>
+                    <p><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 5:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Excel College. All Rights Reserved. | Designed with excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
